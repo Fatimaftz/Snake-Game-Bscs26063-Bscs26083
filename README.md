@@ -26,9 +26,13 @@ Keep level1.txt, level2.txt, and level3.txt in the same folder as the .exe file.
 ## Controls
 
 | Key | Action |
+
 | W / A / S / D | Move up, left, down, or right |
+
 | P | Pause /resume |
+
 | Q | Quit the current game |
+
 For menus, just type the number and then hit Enter.
 
 ## Custom Levels
@@ -43,8 +47,11 @@ Invalid maps are rejected with an error message.
 ## Files
 
 | File | Description |
+
 | main.cpp |  Game source code |
+
 | level1.txt–level3.txt | Level maps |
+
 | highscores.txt | High scores created automatically |
 
 ## Limitations
